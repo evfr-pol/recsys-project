@@ -1,0 +1,17 @@
+\begin{tabular}{lrrrr}
+\toprule
+модель & ML-1M LOO & ML-1M temporal & Beauty LOO & Beauty temporal \\
+\midrule
+SASRec & 0.131\,$\pm$\,0.004 & 0.080\,$\pm$\,0.001 & 0.034\,$\pm$\,0.000 & 0.020\,$\pm$\,0.001 \\
+gSASRec & \textbf{0.172\,$\pm$\,0.001} & \textbf{0.103\,$\pm$\,0.000} & \textbf{0.049\,$\pm$\,0.001} & \underline{0.030\,$\pm$\,0.000} \\
+full softmax & \underline{0.171\,$\pm$\,0.001} & \underline{0.100\,$\pm$\,0.001} & \textbf{0.049\,$\pm$\,0.000} & \underline{0.030\,$\pm$\,0.000} \\
+SSM uniform & \underline{0.168\,$\pm$\,0.002} & \underline{0.099\,$\pm$\,0.000} & \underline{0.048\,$\pm$\,0.001} & 0.029\,$\pm$\,0.000 \\
+in-batch, без поправки & 0.110\,$\pm$\,0.001 & 0.059\,$\pm$\,0.001 & 0.039\,$\pm$\,0.001 & 0.023\,$\pm$\,0.000 \\
+in-batch, logQ & 0.162\,$\pm$\,0.002 & 0.094\,$\pm$\,0.000 & 0.040\,$\pm$\,0.000 & 0.024\,$\pm$\,0.000 \\
+popularity, logQ & 0.165\,$\pm$\,0.000 & \underline{0.099\,$\pm$\,0.001} & 0.046\,$\pm$\,0.001 & 0.028\,$\pm$\,0.000 \\
+MNS, improved & 0.161\,$\pm$\,0.002 & 0.094\,$\pm$\,0.001 & \underline{0.048\,$\pm$\,0.001} & 0.029\,$\pm$\,0.001 \\
+\midrule
+Markov chain & 0.126\,$\pm$\,0.000 & 0.081\,$\pm$\,0.000 & 0.044\,$\pm$\,0.000 & 0.028\,$\pm$\,0.000 \\
+EASE & 0.053\,$\pm$\,0.000 & 0.032\,$\pm$\,0.000 & 0.038\,$\pm$\,0.000 & \textbf{0.031\,$\pm$\,0.000} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,23 @@
+\begin{tabular}{lrrrrr}
+\toprule
+model & setup & val NDCG@10 & test NDCG@10 & ARP@10 & epochs \\
+\midrule
+gbce-inbatch & ML-1M LOO & 0.107 $\pm$ 0.003 & 0.102 $\pm$ 0.004 & 295 $\pm$ 10 & 381 $\pm$ 48 \\
+gbce-inbatch & ML-1M temporal & 0.030 $\pm$ 0.002 & 0.020 $\pm$ 0.001 & 53 $\pm$ 4 & 679 $\pm$ 191 \\
+gbce-inbatch & Beauty LOO & 0.032 $\pm$ 0.000 & 0.028 $\pm$ 0.001 & 10 $\pm$ 1 & 75 $\pm$ 4 \\
+gbce-inbatch & Beauty temporal & 0.031 $\pm$ 0.001 & 0.018 $\pm$ 0.001 & 12 $\pm$ 1 & 80 $\pm$ 3 \\
+gbce-inbatch-iw & ML-1M LOO & 0.161 $\pm$ 0.004 & 0.149 $\pm$ 0.004 & 689 $\pm$ 19 & 403 $\pm$ 36 \\
+gbce-inbatch-shift & ML-1M LOO & 0.159 $\pm$ 0.002 & 0.146 $\pm$ 0.001 & 668 $\pm$ 15 & 396 $\pm$ 30 \\
+gbce-inbatch-shift & ML-1M temporal & 0.048 $\pm$ 0.003 & 0.031 $\pm$ 0.001 & 127 $\pm$ 7 & 525 $\pm$ 56 \\
+gbce-inbatch-shift & Beauty LOO & 0.047 $\pm$ 0.001 & 0.039 $\pm$ 0.002 & 21 $\pm$ 0 & 58 $\pm$ 0 \\
+gbce-inbatch-shift & Beauty temporal & 0.039 $\pm$ 0.001 & 0.023 $\pm$ 0.001 & 22 $\pm$ 0 & 64 $\pm$ 0 \\
+inbatch-logq & ML-1M LOO & 0.172 $\pm$ 0.001 & 0.162 $\pm$ 0.002 & 711 $\pm$ 2 & 214 $\pm$ 9 \\
+inbatch-logq & ML-1M temporal & 0.144 $\pm$ 0.001 & 0.094 $\pm$ 0.000 & 490 $\pm$ 9 & 240 $\pm$ 8 \\
+inbatch-logq & Beauty LOO & 0.050 $\pm$ 0.001 & 0.040 $\pm$ 0.000 & 24 $\pm$ 1 & 58 $\pm$ 0 \\
+inbatch-logq & Beauty temporal & 0.040 $\pm$ 0.001 & 0.024 $\pm$ 0.000 & 19 $\pm$ 0 & 64 $\pm$ 0 \\
+gsasrec & ML-1M LOO & 0.185 $\pm$ 0.001 & 0.172 $\pm$ 0.001 & 758 $\pm$ 2 & 225 $\pm$ 2 \\
+gsasrec & ML-1M temporal & 0.153 $\pm$ 0.000 & 0.103 $\pm$ 0.000 & 550 $\pm$ 6 & 239 $\pm$ 10 \\
+gsasrec & Beauty LOO & 0.061 $\pm$ 0.000 & 0.049 $\pm$ 0.001 & 61 $\pm$ 2 & 58 $\pm$ 0 \\
+gsasrec & Beauty temporal & 0.047 $\pm$ 0.000 & 0.030 $\pm$ 0.000 & 52 $\pm$ 3 & 64 $\pm$ 0 \\
+\bottomrule
+\end{tabular}

@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# project
+/data/
+/outputs/
+/results/
+/wandb/
+lightning_logs/
+/ablation_c/
+/val_npz/
+/docs/

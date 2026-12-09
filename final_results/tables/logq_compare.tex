@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrr}
+\toprule
+loss & LOO NDCG@20 & LOO R@20 & temporal NDCG@20 & temporal R@20 \\
+\midrule
+BCE (sasrec) & 0.1582 / 0.1564 & 0.3542 / 0.3468 & 0.1006 / 0.0997 & 0.2371 / 0.2318 \\
+gBCE (gsasrec) & 0.1975 / 0.1964 & 0.3946 / 0.3949 & 0.1237 / 0.1210 & 0.2689 / 0.2632 \\
+SSM uniform (ssm) & 0.1951 / 0.1921 & 0.3965 / 0.3889 & 0.1201 / 0.1186 & 0.2649 / 0.2609 \\
+in-batch, no logQ (inbatch-none) & 0.1332 / 0.1868 & 0.2950 / 0.3838 & 0.0736 / 0.1117 & 0.1713 / 0.2481 \\
+in-batch, logQ (inbatch-logq) & 0.1874 / 0.1942 & 0.3804 / 0.3889 & 0.1138 / 0.1270 & 0.2512 / 0.2762 \\
+in-batch, improved (inbatch-improved) & 0.1744 / 0.1969 & 0.3648 / 0.3947 & 0.1041 / 0.1269 & 0.2361 / 0.2766 \\
+MNS, improved (mns-improved) & 0.1870 / 0.1972 & 0.3848 / 0.3937 & 0.1148 / 0.1281 & 0.2551 / 0.2792 \\
+full softmax (softmax) & 0.1965 / 0.1937 & 0.3932 / 0.3911 & 0.1206 / 0.1205 & 0.2643 / 0.2640 \\
+\bottomrule
+\end{tabular}

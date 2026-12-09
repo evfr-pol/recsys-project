@@ -1,0 +1,46 @@
+\begin{tabular}{lrrrrr}
+\toprule
+setup & model & S & ECE & predicted head share & true head share \\
+\midrule
+ML-1M LOO & sasrec & 380.79 $\pm$ 3.20 & 0.948 $\pm$ 0.000 & 0.24 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & gsasrec & 4.72 $\pm$ 0.10 & 0.053 $\pm$ 0.002 & 0.29 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & softmax & 1.00 $\pm$ 0.00 & 0.002 $\pm$ 0.000 & 0.31 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & ssm & 1.00 $\pm$ 0.00 & 0.002 $\pm$ 0.000 & 0.31 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & inbatch-none & 1.00 $\pm$ 0.00 & 0.006 $\pm$ 0.000 & 0.11 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & inbatch-logq & 1.00 $\pm$ 0.00 & 0.002 $\pm$ 0.000 & 0.29 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & pop-none & 1.00 $\pm$ 0.00 & 0.004 $\pm$ 0.000 & 0.16 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & pop-logq & 1.00 $\pm$ 0.00 & 0.002 $\pm$ 0.000 & 0.30 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & gbce-inbatch & 5.25 $\pm$ 0.22 & 0.059 $\pm$ 0.006 & 0.06 $\pm$ 0.00 & 0.32 \\
+ML-1M LOO & gbce-inbatch-shift & 5.25 $\pm$ 0.20 & 0.058 $\pm$ 0.002 & 0.26 $\pm$ 0.01 & 0.32 \\
+ML-1M temporal & sasrec & 454.40 $\pm$ 56.17 & 0.952 $\pm$ 0.002 & 0.21 $\pm$ 0.01 & 0.26 \\
+ML-1M temporal & gsasrec & 4.67 $\pm$ 0.08 & 0.046 $\pm$ 0.001 & 0.26 $\pm$ 0.01 & 0.26 \\
+ML-1M temporal & softmax & 1.00 $\pm$ 0.00 & 0.005 $\pm$ 0.000 & 0.27 $\pm$ 0.00 & 0.26 \\
+ML-1M temporal & ssm & 1.00 $\pm$ 0.00 & 0.005 $\pm$ 0.001 & 0.27 $\pm$ 0.00 & 0.26 \\
+ML-1M temporal & inbatch-none & 1.00 $\pm$ 0.00 & 0.010 $\pm$ 0.001 & 0.08 $\pm$ 0.00 & 0.26 \\
+ML-1M temporal & inbatch-logq & 1.00 $\pm$ 0.00 & 0.005 $\pm$ 0.001 & 0.25 $\pm$ 0.01 & 0.26 \\
+ML-1M temporal & pop-none & 1.00 $\pm$ 0.00 & 0.008 $\pm$ 0.000 & 0.12 $\pm$ 0.00 & 0.26 \\
+ML-1M temporal & pop-logq & 1.00 $\pm$ 0.00 & 0.004 $\pm$ 0.000 & 0.28 $\pm$ 0.01 & 0.26 \\
+ML-1M temporal & gbce-inbatch & 8.99 $\pm$ 0.82 & 0.176 $\pm$ 0.011 & 0.03 $\pm$ 0.00 & 0.26 \\
+ML-1M temporal & gbce-inbatch-shift & 9.70 $\pm$ 0.35 & 0.182 $\pm$ 0.007 & 0.12 $\pm$ 0.00 & 0.26 \\
+Beauty LOO & sasrec & 620.77 $\pm$ 101.87 & 0.986 $\pm$ 0.000 & 0.23 $\pm$ 0.01 & 0.19 \\
+Beauty LOO & gsasrec & 23.12 $\pm$ 0.56 & 0.208 $\pm$ 0.012 & 0.24 $\pm$ 0.00 & 0.19 \\
+Beauty LOO & softmax & 1.00 $\pm$ 0.00 & 0.016 $\pm$ 0.000 & 0.28 $\pm$ 0.01 & 0.19 \\
+Beauty LOO & ssm & 1.00 $\pm$ 0.00 & 0.016 $\pm$ 0.004 & 0.29 $\pm$ 0.01 & 0.19 \\
+Beauty LOO & inbatch-none & 1.00 $\pm$ 0.00 & 0.008 $\pm$ 0.004 & 0.09 $\pm$ 0.00 & 0.19 \\
+Beauty LOO & inbatch-logq & 1.00 $\pm$ 0.00 & 0.008 $\pm$ 0.004 & 0.10 $\pm$ 0.00 & 0.19 \\
+Beauty LOO & pop-none & 1.00 $\pm$ 0.00 & 0.007 $\pm$ 0.004 & 0.13 $\pm$ 0.00 & 0.19 \\
+Beauty LOO & pop-logq & 1.00 $\pm$ 0.00 & 0.016 $\pm$ 0.003 & 0.31 $\pm$ 0.01 & 0.19 \\
+Beauty LOO & gbce-inbatch & 52.20 $\pm$ 2.24 & 0.619 $\pm$ 0.010 & 0.03 $\pm$ 0.00 & 0.19 \\
+Beauty LOO & gbce-inbatch-shift & 296.00 $\pm$ 15.24 & 0.636 $\pm$ 0.007 & 0.03 $\pm$ 0.00 & 0.19 \\
+Beauty temporal & sasrec & 567.27 $\pm$ 29.41 & 0.989 $\pm$ 0.000 & 0.22 $\pm$ 0.01 & 0.17 \\
+Beauty temporal & gsasrec & 22.35 $\pm$ 0.58 & 0.221 $\pm$ 0.013 & 0.21 $\pm$ 0.01 & 0.17 \\
+Beauty temporal & softmax & 1.00 $\pm$ 0.00 & 0.020 $\pm$ 0.000 & 0.22 $\pm$ 0.01 & 0.17 \\
+Beauty temporal & ssm & 1.00 $\pm$ 0.00 & 0.013 $\pm$ 0.004 & 0.23 $\pm$ 0.01 & 0.17 \\
+Beauty temporal & inbatch-none & 1.00 $\pm$ 0.00 & 0.011 $\pm$ 0.004 & 0.06 $\pm$ 0.00 & 0.17 \\
+Beauty temporal & inbatch-logq & 1.00 $\pm$ 0.00 & 0.009 $\pm$ 0.000 & 0.07 $\pm$ 0.00 & 0.17 \\
+Beauty temporal & pop-none & 1.00 $\pm$ 0.00 & 0.013 $\pm$ 0.004 & 0.09 $\pm$ 0.00 & 0.17 \\
+Beauty temporal & pop-logq & 1.00 $\pm$ 0.00 & 0.021 $\pm$ 0.003 & 0.25 $\pm$ 0.01 & 0.17 \\
+Beauty temporal & gbce-inbatch & 27.93 $\pm$ 1.83 & 0.395 $\pm$ 0.021 & 0.04 $\pm$ 0.00 & 0.17 \\
+Beauty temporal & gbce-inbatch-shift & 251.79 $\pm$ 22.54 & 0.524 $\pm$ 0.028 & 0.03 $\pm$ 0.00 & 0.17 \\
+\bottomrule
+\end{tabular}
