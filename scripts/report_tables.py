@@ -7,6 +7,7 @@
 import argparse
 import json
 import math
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -62,10 +63,23 @@ def md(title, header, rows):
     return "\n".join(lines) + "\n"
 
 
-def tex(header, rows):
+# report tables where the top-3 of each listed column is marked (bold = 1st, underline = 2nd-3rd)
+HIGHLIGHT = {"main_ndcg10": [1, 2, 3, 4], "main_hr10": [1, 2, 3, 4], "ablations": [1, 2]}
+
+
+def places(rows, j):
+    """Place of each row in column j by the printed mean (ties share a place); None for empty cells."""
+    vals = [float(m.group()) if (m := re.match(r"\d+\.\d+", str(r[j]))) else None for r in rows]
+    return [None if v is None else 1 + sum(o is not None and o > v for o in vals) for v in vals]
+
+
+def tex(header, rows, hl=()):
     esc = lambda x: str(x).replace("±", r"$\pm$").replace("_", r"\_").replace("%", r"\%").replace("≈", r"$\approx$")
     cols = "l" + "r" * (len(header) - 1)
-    body = "\n".join(" & ".join(esc(c) for c in r) + r" \\" for r in rows)
+    pl = {j: places(rows, j) for j in hl}
+    mark = lambda c, p: f"\\textbf{{{c}}}" if p == 1 else (f"\\underline{{{c}}}" if p is not None and p <= 3 else c)
+    body = "\n".join(" & ".join(mark(esc(c), pl[j][i]) if j in pl else esc(c) for j, c in enumerate(r)) + r" \\"
+                     for i, r in enumerate(rows))
     return (f"\\begin{{tabular}}{{{cols}}}\n\\toprule\n" + " & ".join(esc(h) for h in header) + r" \\" + "\n\\midrule\n"
             + body + "\n\\bottomrule\n\\end{tabular}\n")
 
@@ -390,7 +404,7 @@ def main():
     tables = build(Res(res_dir), res_dir, abl_c, Path(args.data))
     (out / "tables.md").write_text("\n".join(md(title, h, r) for _, title, h, r in tables))
     for key, _, h, r in tables:
-        (out / f"{key}.tex").write_text(tex(h, r))
+        (out / f"{key}.tex").write_text(tex(h, r, HIGHLIGHT.get(key, ())))
     for key, body in slide_tables(Res(res_dir), pd.read_csv(res_dir / "runs.csv")).items():
         (out / f"{key}.tex").write_text(body)
     print(f"{len(tables)} tables -> {out}")
